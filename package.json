@@ -1,0 +1,9 @@
+{
+  "name": "figurasgeometricas",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
